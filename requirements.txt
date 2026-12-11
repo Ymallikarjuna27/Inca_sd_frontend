@@ -1,5 +1,5 @@
-aiohttp
-botbuilder-core
-botbuilder-integration-aiohttp
+aiohttp>=3.9,<4
+botbuilder-core>=4.16,<5
+botbuilder-integration-aiohttp>=4.16,<5
 python-dotenv
 gunicorn
